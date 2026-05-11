@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+*.sqlite
+*.sqlite3
+*.db
+spike/samples/
+data/
+.playwright/
+.DS_Store
