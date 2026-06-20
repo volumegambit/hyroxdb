@@ -42,6 +42,17 @@ If `--headed` helps you debug, add it. Outputs land in `spike/samples/`
 (gitignored). Once it's run, share `summary.json` and the three HTML files
 back so we can wire up parsing.
 
+## Quick lookup for one athlete
+
+Once setup is done, you can fetch the most recent N results for any name:
+
+```bash
+python scripts/lookup.py --name "WEI HUI ENG" --last 2
+```
+
+Output lands in `spike/lookup/matches.json` plus raw HTML for every page
+visited (useful for tightening the parsers if matching fails).
+
 ## Planned next steps
 
 1. Confirm the URL conventions + table structure from spike output.
